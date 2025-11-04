@@ -8,16 +8,23 @@
 [![Methods](https://img.shields.io/badge/Methods-60%2B-orange.svg)](#calculation-methods)
 
 ## 📋 Table of Contents
-- [Overview](#overview)
-- [Features](#features)
-- [Installation](#installation)
-- [Quick Start](#quick-start)
-- [Supported Shapes](#supported-shapes)
-- [Usage Examples](#usage-examples)
-- [Project Structure](#project-structure)
-- [API Documentation](#api-documentation)
-- [Contributing](#contributing)
-- [License](#license)
+- [🎯 Overview](#-overview)
+- [✨ Features](#-features)
+- [🚀 Installation](#-installation)
+- [🎯 Quick Start](#-quick-start)
+- [📐 Supported Shapes](#-supported-shapes)
+- [💡 Usage Examples](#-usage-examples)
+- [📁 Project Structure](#-project-structure)
+- [📚 API Documentation](#-api-documentation)
+- [🎛️ Advanced Features](#️-advanced-features)
+- [🧪 Testing](#-testing)
+- [🤝 Contributing](#-contributing)
+- [🔬 Mathematical Formulas](#-mathematical-formulas)
+- [🐛 Troubleshooting](#-troubleshooting)
+- [📈 Future Enhancements](#-future-enhancements)
+- [📝 License](#-license)
+- [🙏 Acknowledgments](#-acknowledgments)
+
 
 ## 🎯 Overview
 
